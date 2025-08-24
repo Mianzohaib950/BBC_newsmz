@@ -1,0 +1,256 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#topbar-section{
+  
+    width: 1500px;
+    height: 40%;
+    margin-top: 10px;
+    
+
+  
+    
+
+}
+.topbar:hover{
+    background-color: red;
+   
+}
+#logo{
+    float: left;
+}
+.topbar-menu{
+    
+
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    height: 30%;
+    float: left;
+    margin-right: 20px;
+    
+   
+    
+
+}
+
+#sign-logo{
+    color: black;
+    margin: 8px;
+    float: left;
+}
+#sign-text{
+ 
+    font-size: 15px;
+    font-weight: bold;
+    top: 13px;
+    position: relative;
+    margin-right: 50px;
+   
+}
+#sign-text:hover{
+    background-color: red;
+}
+
+.topbar{
+  
+    font-size: 20px;
+    font-weight: bold;
+     padding: 10px;
+    
+   
+    
+}
+#more-arrow{
+    margin-left: 2px;
+    margin-top: 15px;
+    
+    
+    
+}
+#search-box{
+    float: left;
+    background-color: grey;
+    border: none;
+    padding: 6px;
+    font-weight: bold;
+    margin-left: 50px;
+   
+}
+#search-icon{
+    height: 28px;
+}
+.clear{
+    clear: both;
+}
+#menubar-container{
+    width: 250%;
+    height: 70px;
+    background-color: rgb(194, 35, 35);
+    margin-top: 15px;
+    
+}
+#menubar{
+    
+    margin: 0 auto;
+   
+    
+}
+h1{
+    margin: 0;
+    font-weight: bold;
+    color: white;
+    padding-top: 8px;
+    font-size: 50px;
+    margin-left: 20px;
+    padding: 12px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#menubar2-container{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(153, 4, 4);
+    
+
+}
+
+#menubar2{
+    width: 1000px;
+    
+    margin: 0 auto;
+    
+
+}
+#menubar2 a{
+   
+    color: white;
+    text-decoration: none;
+    padding-right: 20px;
+    padding-left: 20px;
+   border-right: 1px solid white;
+ position: relative;
+   top: 10px;
+   text-align: center;
+
+  
+
+   
+
+}
+#menubar2 a:hover{
+   color: blue;
+   cursor: pointer;
+}
+#no-border{
+    border: none ! important;
+}
+#menu-logo{
+    position: relative;
+    top: 12px;
+
+}
+#page-container{
+    margin: 100px;
+    margin: 0 auto;
+    margin-left: 30px;
+}
+h2{
+    border-bottom: 2px solid rgb(146, 22, 22);
+    width: 130px;
+
+}
+h3 a{
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 22px;
+}
+#article-container a :hover{
+    background-color: black;
+}
+#article-summary{
+    width: 250px;
+    float: left;
+    font-weight: normal;
+}
+#article-summary img{
+    width: 19px;
+    position: relative;
+    top: 5px;
+}    
+
+.topic-link{
+    text-decoration: none;
+    color: brown;
+
+    
+}
+.date{
+    top: 10px;
+    
+}
+.topic-link:hover{
+    background-color: black;
+}
+.hr{
+    width: 50px;
+    border-bottom: 2px solid maroon;
+}
+.article-link{
+    text-decoration: none;
+    color: black;
+
+}
+.main-article-image{
+    width: 400px;
+}
+#main-article{
+    float: left;
+    padding-right: 10px;
+    margin-top: 30px;
+    border-right: 1px solid grey;
+    
+}
+#watch-listen{
+    width: 280px;
+    float: left;
+    margin-left: 20px;
+}
+h4{
+    font-weight: bold;
+    font-size: 20px;
+}
+.side-article p img{
+      width: 19px;
+    position: relative;
+    top: 5px;
+    top: -10px;
+
+}
+.side-article span{
+    top: -15px;
+    position: relative;
+}
+.article-side-image{
+    border: 1px solid white;
+    float: left;
+    width: 100px;
+    margin-right: 10px;
+}
+.watch-listen-link{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+
+.watch-listen-link:hover{
+    color: maroon;
+}
+.tech{
+    color: maroon;
+    text-decoration: underline;
+    top: -15px;
+    position: relative;
+}
+
+
